@@ -1,1 +1,1 @@
-_Find out more about the N2D method at https://n2dmethod.com_
+_Find out more about the N2D Method at https://n2dmethod.com_
