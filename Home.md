@@ -1,9 +1,9 @@
 # Welcome to the N2D Method wiki!
 
 ## Clear priorities for your projects or business
-Get decision-making superpowers.
+### Get decision-making superpowers.
 
-https://youtu.be/MqwjbZdJXLw
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/MqwjbZdJXLw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
 
 The algorithmic decision-making model based on jobs-to-be-done
 The N2D Method is a system for deciding what to do next. It brings simplicity and clarity to the challenge of choosing between initiatives in complex circumstances.
