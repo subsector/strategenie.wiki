@@ -1,0 +1,1 @@
+"Algorithms are opinions embedded in code," says Cathy O'Neil in Weapons of Math Destruction. This is the opinion embedded at the heart of the N2D Method algorithm: organisations exist to serve people's needs.
