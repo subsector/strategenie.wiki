@@ -1,4 +1,4 @@
-# Welcome to the N2D Method wiki!
+# Welcome to the N2D Method wiki
 
 ## Clear priorities for your projects or business
 _Get decision-making superpowers_
