@@ -1,1 +1,1 @@
-Welcome to the n2dmethod wiki!
+Welcome to the N2D Method wiki!
