@@ -1,0 +1,3 @@
+For projects focused mainly on marketing or communications, make sure you extract emotional and social JTBD from the stakeholders and "customers". Emotional and social JTBD are often the needs best served by marketing/comms activities. It's much harder to serve functional JTBD with marketing/comms alone.
+
+Any marketing or comms ideas may be added as a specific item in the Initiative Scorecard for evaluation.
