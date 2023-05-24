@@ -11,24 +11,16 @@ Whichever you choose, agree on a key before scoring. A few examples are presente
 
 ### Cost to Implement
 
-3 = free (or already paid)
-
-2 = 1 to 5k
-
-1 = 5.1k to 10k
-
-0 = 10.1k to 15k
-
--1 = over 15k
+* 5 = free (or already paid)
+* 4 = 1 to 5k
+* 3 = 5.1k to 10k
+* 2 = 10.1k to 15k
+* 1 = over 15k
 
 ### Time to Implement
 
-3 = less than 1 week (or already done)
-
-2 = 3 to 4 weeks
-
-1 = 1 to 3 months
-
-0 = 3 to 6 months
-
--1 = 6 months+
+* 5 = less than 1 week (or already done)
+* 4 = 3 to 4 weeks
+* 3 = 1 to 3 months
+* 2 = 3 to 6 months
+* 1 = 6 months+
