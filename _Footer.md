@@ -1,1 +1,1 @@
-_Find out more about Strategenie at https://dearson.co_
+_Find out more about Strategenie at https://strategenie.io_
