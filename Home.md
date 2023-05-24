@@ -1,7 +1,7 @@
 # Welcome to the Strategenie wiki
 
 ## Understand What Matters
-Clear priorities for your projects or organisation
+Clear priorities for your project or organisation.
 
 Strategenie helps you decide what's most important and what to do next, making tough decisions easier and clearer for everyone involved. 
 
