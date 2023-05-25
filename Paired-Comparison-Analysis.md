@@ -1,9 +1,9 @@
 A technique for determining relative importance
 
 
-Sometimes, you might find that people struggle to determine the relative importance of a set of things. In the N2D Method, this might be business objectives, the people an organisation cares about, or custom dimensions in the Initiative Scorecard.
+Sometimes, you might find that people struggle to determine the relative importance of a set of things. With Strategenie, this might be business goals, the people an organisation cares about, or custom dimensions in the Initiative Scorecard.
 
-This is an example of how to use a paired comparison analysis to help a group figure out which dimension is more important than another dimension. You can use the same technique for objectives and "customers" too.
+This is an example of how to use a paired comparison analysis to help a group figure out which dimension is more important than another dimension. You can use the same technique for goals and "customers" too.
 
 Make a grid and add the dimensions across the side and the top. In the white boxes (ignore the orange ones) note which dimension is more important than its pair by entering the letter of the most important one.
 
