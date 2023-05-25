@@ -1,7 +1,7 @@
 Some suggestions for custom dimensions for the Initiative Scorecard
 
 
-When using the Initiative Scorecard to prioritise specific ideas, tactics, features etc, you'll need to agree on some assessment dimensions and a key. The key is critical to consistent scoring.
+When using the [Initiative Scorecard](https://github.com/subsector/strategenie/wiki/Initiative-Scorecard) to prioritise specific ideas, tactics, features etc, you'll need to agree on some assessment dimensions and a key. The key is critical to consistent scoring.
 
 We've seen a wide variety of dimensions used: cost to implement, cost to maintain, time to implement, staff morale uplift, training required, the degree to which an initiative realises a particular brand value, investment longevity etc.
 
