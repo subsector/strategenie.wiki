@@ -1,12 +1,12 @@
-Whether you're using the Needs Matrix, Service Scorecard or Initiative Scorecard, you will inevitably encounter situations where people can't agree on a score for something.
+Whether you're using the Needs Matrix, Opportunity Scorecard or Initiative Scorecard, you will inevitably encounter situations where people can't agree on a score for something.
 
-You're likely to find that the question you're using the Method to answer is a variation of "what should we do next". There are likely to be some [unknown unknowns](https://www.pmi.org/learning/library/characterizing-unknown-unknowns-6077).
+You're likely to find that the question you're using Strategenie to answer is a variation of "what should we do next". There are likely to be some [unknown unknowns](https://www.pmi.org/learning/library/characterizing-unknown-unknowns-6077).
 
-This is perfectly natural. A general principle for working with the Method is that _"evidence beats opinion"_.
+This is perfectly natural. A general principle for working with Strategenie is that _"evidence beats opinion"_.
 
-So, if it's possible to refer to existing evidence, that's great. In most instances though, the very fact that you are working through the Method with an organisation implies that evidence might not be easily accessible (for example, in a coaching situation where you're dealing with social and emotional needs, rather than purely functional ones; or perhaps an organisation is considering entering a new market, creating a new product or service, or the people they care about have changed radically).
+So, if it's possible to refer to existing evidence, that's great. In most instances though, the very fact that you are working through Strategenie with an organisation implies that evidence might not be easily accessible (for example, in a coaching situation where you're dealing with social and emotional needs, rather than purely functional ones; or perhaps an organisation is considering entering a new market, creating a new product or service, or the people they care about have changed radically).
 
-For the Initiative Scorecard, the range of scores is kept deliberately small in order to make decision-making simpler. Participants tend not to debate scores on the Service Scorecard much. Where there is often disagreement is in assigning relative weights to "customer" types when creating a Needs Matrix.
+For the Initiative Scorecard, the range of scores is kept deliberately small in order to make decision-making simpler. Participants tend not to debate scores on the Opportunity Scorecard much. Where there is often disagreement is in assigning relative weights to "customer" types when creating a Needs Matrix.
 
 We've seen a number of effective approaches if there's a strong disagreement between participants:
 
@@ -21,4 +21,4 @@ We've seen a number of effective approaches if there's a strong disagreement bet
 -   overrule - use as a last resort if the CEO (or similar position) hasn't been involved in the session. Ask for their interpretation of the relative values. They'll find it very interesting that there's disagreement in their senior team
     
 
-Given the breadth of industry application of the Method, we'll keep updating these materials with the experiences of practitioners.
+Given the breadth of industry application of Strategenie, we'll keep updating these materials with the experiences of practitioners.
