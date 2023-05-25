@@ -1,9 +1,9 @@
-What sort of problems can the N2D Method be used to solve?
+What sort of problems can Strategenie be used to solve?
 
 
-The N2D Method tools may be used in numerous ways to solve a wide variety of problems. [Here are a few short videos explaining some popular use cases](https://youtube.com/playlist?list=PL7lqr5jG2sEw8riCq4KMDXaijftYRE3Za).
+The Strategenie tools may be used in numerous ways to solve a wide variety of problems. [Here are a few short videos explaining some popular use cases](https://youtube.com/playlist?list=PL7lqr5jG2sEw8riCq4KMDXaijftYRE3Za).
 
-Often the problems N2D solves are confidential in nature. Here are some of the challenges it has been applied to recently, for enterprises, consultants and agencies:
+Often the problems Strategenie solves are confidential in nature. Here are some of the challenges it has been applied to recently, for enterprises, consultants and agencies:
 
 ### Innovation and Communication
 
