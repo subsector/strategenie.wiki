@@ -2,7 +2,7 @@ Incorporating the "voice of the customer" (or the people your organisation serve
 
 ### Qualitative Research
 
--   Interview at least 5 of each "customer" type
+-   Interview about 5 of each "customer" type
     
 -   Open-ended questions, probing for JTBD
     
@@ -21,14 +21,14 @@ This is an excellent breakdown of [how GitLab conduct JTBD interviews](https://a
 
 When you have a code frame of JTBD, you can expand your base of respondents using a simple survey. Here is a sample template.
 
--   Q1: Which of the following most closely describes you? Populate this with your list of "customer" types, including an Other option
+-   Q1: Which of the following most closely describes you? Populate this with your list of segment types, including an Other option
     
 -   Q2: How important are the following to you? Populate with your JTBD list - ideally rate on a percentile scale but be very clear that choosing 0 means N/A (i.e. "I don't have this need/JTBD")
     
 -   Q3: How satisfied are you with the way <organisation> is currently serving the following needs? Populate with the same JTBD list - rate on percentile range to make the analysis simpler
     
 
-_NB - when entering the results into the Method, you'll be entering a rough percentage. You can use whatever scale you want on the survey but you'll need to convert the total to a percentage eventually._
+_NB - when entering the results into Strategenie, you'll be entering a rough percentage. You can use whatever scale you want on the survey but you'll need to convert the total to a percentage eventually._
 
 ### Research Tools
 
