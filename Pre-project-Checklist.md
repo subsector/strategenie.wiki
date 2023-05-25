@@ -1,7 +1,7 @@
 How to prepare for a project to ensure high quality inputs
 
 
-Here are a few things worth considering before starting an N2D Method project. You don't have to have answers for all of these questions but thinking about them before you get started will give you a higher quality outcome.
+Here are a few things worth considering before starting a Strategenie project. You don't have to have answers for all of these questions but thinking about them before you get started will give you a higher quality outcome.
 
 ### Which organisation is the project for?
 
@@ -9,15 +9,15 @@ Being clear about who you're determining priorities for helps you avoid uncertai
 
 ### Who are the stakeholders?
 
-You'll need to confirm which specific individuals are going to be part of the stakeholder group. The fewer there are, the easier the project is to manage. Having said that, the Method can cope with lots of differing opinions. As a general rule, the stakeholders should be people that can speak confidently on behalf of the organisation.
+You'll need to confirm which specific individuals are going to be part of the stakeholder group. The fewer there are, the easier the project is to manage. Having said that, Strategenie can cope with lots of differing opinions. As a general rule, the stakeholders should be people that can speak confidently on behalf of the organisation.
 
-### How will you discover the business objectives?
+### How will you discover the organisation's goals?
 
-You might already know what the organisation is trying to achieve. Even if you do, it's usually a good idea to validate these with the stakeholders. Many practitioners find it useful to run a working session with that group, in order to make sure you're working with high-level objectives and that people agree on their relative priority. The [Why-By Ladder] can help to set high-level objectives, and if the group struggle to determine relative priorities, try using [paired comparison analysis].
+You might already know what the organisation is trying to achieve. Even if you do, it's usually a good idea to validate these with the stakeholders. Many practitioners find it useful to run a working session with that group, in order to make sure you're working with high-level goals and that people agree on their relative priority. The [Why-By Ladder] can help to set high-level goals, and if the group struggle to determine relative priorities, try using [paired comparison analysis].
 
 ### How will you discover who the organisation cares about most?
 
-As with business objectives, this is generally best handled in a stakeholder working session. You may find that the group suggests a long list of "customer" types whose needs they care about. If you find that you have more than 10 segments, you'll probably find it useful to do a clustering exercise with that group. Group the different segments into buckets differentiated by the needs of that group: if two customer types have the same set of needs, then they can be grouped together and the segment given a name that reflects that. You can use [paired comparison analysis] again if the group are struggling to determine the relative importance of these segments.
+As with organisation goals, this is generally best handled in a stakeholder working session. You may find that the group suggests a long list of "customer" types whose needs they care about. If you find that you have more than 10 segments, you'll probably find it useful to do a clustering exercise with that group. Group the different segments into buckets differentiated by the needs of that group: if two segments have the same set of needs, then they can be grouped together and the segment given a name that reflects that. You can use [paired comparison analysis] again if the group are struggling to determine the relative importance of these segments.
 
 ### How will you discover the jobs-to-be-done?
 
@@ -25,13 +25,13 @@ Your stakeholder group should be able to suggest some JTBD that the "customers" 
 
 ### How will you schedule the project?
 
-This is, of course, entirely up to you. However, at the very least, you'll want to schedule a stakeholder working session as one of the first events. If you can confirm objectives, customers and some sample jobs-to-be-done at that session, the rest of the project will run smoothly.
+This is, of course, entirely up to you. However, at the very least, you'll want to schedule a stakeholder working session as one of the first events. If you can confirm goals, segments and some sample jobs-to-be-done at that session, the rest of the project will run smoothly.
 
-The Method is flexible enough to be used in a variety of ways from this point, you could:
+Strategenie is flexible enough to be used in a variety of ways from this point, you could:
 
 -   Extend the stakeholder session and work through the tools together. This will give you the first draft of the results quite rapidly but everyone should be aware that some assumptions may be baked in and should be validated with customer research
     
--   Schedule some interviews with representatives from each "customer" segment in order to validate the suggested JTBD
+-   Schedule some interviews with representatives from each segment in order to validate the suggested JTBD
     
 -   Run an online survey to gather more data on customer needs ([template and tips here])
     
