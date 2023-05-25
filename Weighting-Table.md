@@ -39,7 +39,7 @@ For a JTBD to achieve a weighting of 100 all of the following would have to be t
     
 -   the JTBD is absolutely critical to every segment
     
--   helping people achieve the JTBD would accomplish every single objective the organisation has
+-   helping people achieve the JTBD would accomplish every single goal the organisation has
     
 
 Very low probability that this will ever be the case. This is why the weighting table gets steeper. It's much harder to achieve scores on the steeper part of the slope.
