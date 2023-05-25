@@ -1,4 +1,4 @@
-An initiative is something specific you wish to assess against the JTBD and a set of business dimensions. An initiative is something the organisation is considering doing.
+An initiative is something specific you wish to assess against the JTBD and a set of dimensions. An initiative is something the organisation is considering doing.
 
 It might be micro: add x to our homepage. Or macro: outsource business function y, or acquire business z.
 
