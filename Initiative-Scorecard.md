@@ -3,7 +3,7 @@ An overview of the Initiative Scorecard
 
 The Initiative Scorecard is where you evaluate a set of specific “initiatives” you might wish to act on. Initiatives may be large or small, macro or micro. An initiative might be a feature on a website, a supplier you’re considering, a company you’re thinking of acquiring, an internal change or training initiative, new hardware or software, etc. 
 
-_An initiative is something large or small that you might be considering doing._
+>_An initiative is something large or small that you might be considering doing._
 
 Add initiatives, then rate them for the impact they are likely to have on any of the needs or jobs-to-be-done identified in the Needs Matrix. 
 
