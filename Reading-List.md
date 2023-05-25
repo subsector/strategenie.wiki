@@ -1,4 +1,4 @@
-Books and articles related to core N2D topics
+Books and articles related to core Strategenie topics
 
 
 We've often asked to recommend further reading on a number of subjects, so we'll list them here. Expect this page to be updated regularly.
