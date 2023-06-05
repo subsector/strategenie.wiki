@@ -9,7 +9,7 @@ Make a grid and add the dimensions across the side and the top. In the white box
 
 Then add a number after the letter. If it’s slightly more important enter 1. If it’s significantly more important enter 3. Use a 2 if it’s between. Then total the values for each letter.
 
-![Paired Comparison Analysis](https://drive.google.com/file/d/1WeUthOLNZWPkeqk8mBG6N-Q_2izSqHej/view?usp=sharing)
+<iframe src="https://drive.google.com/file/d/1WeUthOLNZWPkeqk8mBG6N-Q_2izSqHej/preview" width="640" height="480" allow="autoplay"></iframe>
 
 In this example, A=5, C=4, B=3 and D=0, which gives us the relative importance of each dimension.
 
