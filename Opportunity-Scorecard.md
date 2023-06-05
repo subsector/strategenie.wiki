@@ -17,7 +17,7 @@ As the Opportunity Scorecard is an optional tool, the results won't influence th
 
 ### Segment View
 
-In most instances, the standard view is the best option. If you're using the [survey template] from the knowledge base, you'll be able to transfer the scores simply. Some projects may require a greater degree of specificity though.
+In most instances, the standard view is the best option. If you're using the [survey template](https://github.com/subsector/strategenie/wiki/Research-Tips) from the knowledge base, you'll be able to transfer the scores simply. Some projects may require a greater degree of specificity though.
 
 For example, say you have a project where there are some very polarised segments. Some JTBD aren't applicable _at all_ for a given segment and that segment is an important one. How would you score this?
 
