@@ -9,6 +9,6 @@ In the diagram below, each downward arrow is where you would ask "by?" or "how?"
 
 Conversely, if you're looking to reach a higher level goal, you'd ask "why?" instead.
 
-![[Screenshot 2019-02-04 at 19.30.27.png]]
+![](https://drive.google.com/uc?id=1A6I2Hj07OtJmP4Wmu1ol9Y0KR5ypvoCF)
 
 I honestly can't remember to whom this should be attributed but I think I encountered it via the [Account Planning Group](https://www.apg.org.uk/).
