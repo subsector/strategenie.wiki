@@ -9,7 +9,7 @@ Weightings for scorecard dimensions may be set and changed manually as a score f
 
 Why isn't the default 50? Well, if you look at the weighting table below, you'll see that the value in the centre of the Needs Matrix is 5*5, which is 25.
 
-![[weighting-table.png]]
+![Weighting Table](https://drive.google.com/uc?id=1PyVJ_fucNJVcZCotzwuxEH5RC9HNydYj)
 
 ### The simplest way to select a weighting for a dimension
 
@@ -29,7 +29,7 @@ What makes Method weighting more complicated still is that it’s a 2-dimensiona
 
 This is what the weighting table looks like visualised in a 3D plot. You’ll notice that it gets much steeper toward the top right.
 
-![[MSP423523ed45a056gdefgb00004fbc6189g81b2d92.gif]]
+![Non-linear array](https://drive.google.com/uc?id=1pVNA5WKAMI19xGSkh6rTMKcrZB8Ro5P6)
 
 Plot courtesy of [WolframAlpha](https://www.wolframalpha.com/input/?i=plot+x%5E2+y%5E2%2C+x%3D1..10%2C+y%3D1..10).
 
