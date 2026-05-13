@@ -1,1 +1,1 @@
-_Find out more about Strategenie at https://strategenie.io_
+_Find out more about Strategenie at https://volcanobase.co/products/strategenie_
